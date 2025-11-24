@@ -1,5 +1,9 @@
 # Lab9Web
 
+# Langkah - langkah Praktikum 9
+
+
+
 # Pertanyaan & Tugas
 
 **Implementasikan konsep modularisasi pada kode program praktikum 8 tentang database, 
@@ -227,6 +231,18 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 ```
 
 
+Output
+
+
+
+
+<img width="1917" height="956" alt="Screenshot 2025-11-24 212642" src="https://github.com/user-attachments/assets/d181ed39-17de-47f0-8369-9e44ea399a5a" />
+
+
+
+
+
+
   **2. DASHBOARD (Halaman Utama)**
   
 Fitur:
@@ -288,6 +304,17 @@ if ($result) {
 
 <?php require('views/footer.php'); ?>
 ```
+
+Output
+
+
+
+
+<img width="1919" height="941" alt="Screenshot 2025-11-24 212714" src="https://github.com/user-attachments/assets/5124cbed-cebc-42f7-92d8-e308ec054743" />
+
+
+
+
 
 
 
@@ -361,6 +388,18 @@ if (!$result) {
     <?php endif; ?>
 </div>
 ```
+
+Output
+
+
+
+
+<img width="1919" height="952" alt="Screenshot 2025-11-24 212744" src="https://github.com/user-attachments/assets/50215adf-76ce-43ca-a450-96f7c364cae2" />
+
+
+
+
+
 
 
 
@@ -452,6 +491,17 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 </div>
 ```
 
+Output
+
+
+
+
+<img width="612" height="644" alt="Screenshot 2025-11-24 212904" src="https://github.com/user-attachments/assets/4e2c2ac3-57fe-4e14-8bc4-4bd60683df2b" />
+
+
+
+
+
 
 
 **5. LOGOUT (Konfirmasi)**
@@ -510,4 +560,17 @@ if (isset($_POST['cancel_logout'])) {
 </body>
 </html>
 ```
+
+Output
+
+
+
+
+<img width="1916" height="950" alt="Screenshot 2025-11-24 213223" src="https://github.com/user-attachments/assets/a20ce2c0-b2bc-4398-9938-2a624f9e073b" />
+
+
+
+
+
+
 
