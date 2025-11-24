@@ -33,7 +33,7 @@ Fitur:
 - Animasi slide-in untuk efek modern
 
   Code modules/auth/login.php
-  ```
+```
 <?php
 if (session_status() == PHP_SESSION_NONE) {
     session_start();
@@ -224,7 +224,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     </div>
 </body>
 </html>
-  ```
+```
 
 
   **2. DASHBOARD (Halaman Utama)**
@@ -237,7 +237,7 @@ Fitur:
 - Design responsive dengan grid layout
 
   Kode views/dashboard.php
-  ```
+```
 <?php 
 // Hitung total barang untuk dashboard
 require_once('config/database.php');
@@ -287,7 +287,7 @@ if ($result) {
 </div>
 
 <?php require('views/footer.php'); ?>
-  ```
+```
 
 
 
